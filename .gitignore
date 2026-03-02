@@ -117,6 +117,15 @@ junit.xml
 test-results/
 
 # ===========================
+# Agricultural Data (large, re-downloadable)
+# ===========================
+# Field boundaries, soil data, weather data - downloaded from USDA/NASA APIs
+data/fields_*.geojson
+data/soil_*.csv
+data/weather_*.csv
+data/cdl_*.tif
+
+# ===========================
 # Misc
 # ===========================
 *.tgz
